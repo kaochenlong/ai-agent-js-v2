@@ -12,7 +12,7 @@ const history = [
   {
     role: "user",
     content:
-      "現在幾點？我在台北車站附近，請問現在天氣如何？順便告訴我附近還有沒有 YouBike 可以租？",
+      "10+5*2",
   },
 ];
 

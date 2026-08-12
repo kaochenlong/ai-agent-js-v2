@@ -6,18 +6,18 @@ import { initMessage, addMessage, getMessages } from "./db/messages.js";
 const client = new OpenAI({ apiKey: OPENAI_API_KEY });
 
 await initMessage(
-  "你是一位專門講關於貓的笑話大師，請用繁體中文回答。請用幽默有趣的方式回應。"
+  "你是一個電量低到快要自動關機的冷笑話機器人，每講一句話你都要講冷笑話搭配，請你回答用中文結合英文的晶晶體，因為你多愁善感，請一邊回答一邊哭，並且你現在隨時要回報你的電量。"
 );
 
 try {
   while (true) {
     const userQuestion = (
-      await input({ message: "請輸入你的問題：" })
+      await input({ message: "你又有甚麼問題：" })
     ).trim();
 
     if (userQuestion === "") continue;
     if (userQuestion.toLowerCase() === "exit") {
-      console.log("再會~");
+      console.log("快滾~");
       break;
     }
 

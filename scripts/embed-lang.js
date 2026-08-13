@@ -8,18 +8,18 @@ import {
   EMBEDDING_MODEL,
 } from "../lib/qdrant.js";
 
-const CSV_PATH = "data/netflix_titles.csv";
+//const CSV_PATH = "data/netflix_titles.csv";
+const CSV_PATH = "data/langue.csv";
 const BATCH_SIZE = 100;
 
 function rowToText(row) {
   return [
-    row.title,
-    row.type,
-    row.director,
-    row.cast,
-    row.country,
-    row.listed_in,
-    row.description,
+    row.Name,
+    row.Main,
+    row.Usage,
+    row.Difficulty,
+    row.Pros,
+    row.Cons,
   ]
     .filter(Boolean)
     .join(" | ");
@@ -61,17 +61,11 @@ async function main() {
       id: i + idx,
       vector: vectors[idx],
       payload: {
-        show_id: row.show_id,
-        title: row.title,
-        type: row.type,
-        director: row.director,
-        cast: row.cast,
-        country: row.country,
-        release_year: row.release_year,
-        rating: row.rating,
-        duration: row.duration,
-        listed_in: row.listed_in,
-        description: row.description,
+        Name: row.Name,
+        Main_Usage: row.Main_Usage,
+        Difficulty: row.Difficulty,
+        Pros: row.Pros,
+        Cons: row.Cons,
       },
     }));
 

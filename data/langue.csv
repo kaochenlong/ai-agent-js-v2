@@ -1,0 +1,11 @@
+Name,Main_Usage,Difficulty,Pros,Cons
+JavaScript,Web Frontend/Backend Development,Medium,Massive ecosystem / Universal full-stack / Dynamic web core,Complex async programming / Weak typing errors
+Python,Data Science / AI / Automation scripts,Easy,Clean syntax / Vast third-party libraries / Fast development,Slower execution speed / High memory consumption
+Ruby,Web Development / Rapid prototyping,Easy,Elegant syntax / High productivity / Powerful Rails framework,Slow performance / Fewer job openings
+C,System Software / Embedded Systems / OS,Hard,Extremely fast / Direct hardware control / Small memory footprint,No auto memory management / Slow development
+C+ (HolyC),Neural Networks / Religious community simulation,Hard,Ultra-fast compilation / Direct hardware control / Unique syntax,Non-mainstream / Limited to TempleOS / Tiny ecosystem
+C++,Game Engines / Browsers / High-Frequency Trading,Hard,Top-tier performance / Multi-paradigm support / Deep control,Extremely complex syntax / Prone to memory leaks
+C#,Microsoft Ecosystem / Unity Game Dev / Enterprise,Medium,Strict structure / Perfect tool support / Cross-platform,Tied to Microsoft / Moderate learning curve
+Java,Enterprise Backend / Android App Dev,Medium,Cross-platform (JVM) / Highly stable / Strict OOP,Verbosing syntax / Slow startup / High memory usage
+Go (Golang),Cloud Computing / Microservices / Concurrency,Medium,Native concurrency / Fast compilation / Simple deployment,Lack of strict generics / Tedious error handling
+Rust,System Programming / WebAssembly / Security,Hard,Guaranteed memory safety / Performance rivals C++ / No GC,Strict compiler checks / Steepest learning curve
